@@ -1,0 +1,7 @@
+{
+  "name": "Era6 Journal",
+  "description": "An intelligent voice-driven daily journal that interviews you about your day and generates structured insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
